@@ -3,6 +3,7 @@
 import Image, { StaticImageData } from "next/image";
 import { motion } from "framer-motion";
 import { ArrowRightIcon } from "lucide-react";
+import { ReserverButton } from "./reserverButton";
 
 type Car = {
     model: string,
@@ -13,7 +14,7 @@ type Car = {
 export const Catalogue = ({model, description, img}: Car) => {
     return (
         <div className="w-[90%] relative mx-auto">
-            <h2 className="absolute mt-[10%] lg:mt-[5%] inset-0 text-6xl lg:text-10xl text-secondary text-center font-bold font-mono">
+            <h2 className="absolute mt-[10%] lg:mt-[5%] inset-0 text-6xl lg:text-10xl text-secondary text-center font-bold font-serif">
                 {model}
             </h2>
             <Image
