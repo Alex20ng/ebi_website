@@ -3,20 +3,67 @@ import car2 from "@/public/car2.png";
 import car3 from "@/public/car1.png";
 import car4 from "@/public/car4.png";
 import car5 from "@/public/car5.png";
+import Image from "next/image";
+import car from "@/public/car.png";
+import logo from "@/public/logo.png";
 import { Catalogue } from "./components/catalogue";
 import { Carousel } from "antd";
 import { CityCard } from "./components/cityCard";
 import { MenuDeroulant } from "./components/menuDeroulant";
-import { motion } from "framer-motion";
 import { PriceButton } from "./components/priceButton";
 import { RateCard } from "./components/rateCard";
 import { ReserverButton } from "./components/reserverButton";
+import { HamburgerMenu } from "./components/hamburgerMenu";
+import { ContactButton } from "./components/contactButton";
+import { ReserverButton2 } from "./components/reserverButton2";
 
 
 export default function Home() {
   return (
     <div className="">
-      <section className="min-h-screen p-8 lg:p-6 bg-primary">
+      <section className="min-h-screen">
+        <div 
+          className="relative bg-center bg-size-100 lg:bg-size-20 h-screen"
+          style={{
+            backgroundImage: "url('/bg.png')"
+          }}
+        >
+          <div className="p-4 lg:p-0">
+            <div className="flex h-10 lg:bg-black/70">
+              <Image
+                src={logo}
+                alt="LOGO"
+                width={80}
+                height={80}
+              />
+              <HamburgerMenu/>
+              <div className="hidden lg:flex justify-end gap-6 items-center text-white mr-4 w-[50%] text-2xs font-semibold ml-auto">
+                <button className="cursor-pointer">Accueil</button>
+                <button className="cursor-pointer">A propos</button>
+                <button className="cursor-pointer">Catalogue</button>
+                <ContactButton/>
+              </div>
+            </div>
+            <div className="absolute top-8/10 lg:top-7/10 right-32/100 lg:right-48/100 transform rotate-348">
+              <Image
+                src={car}
+                alt="Voiture"
+                width={120}
+                height={120}
+              />
+            </div>
+            <h1 className="mt-[60%] mb-[5%] lg:ml-[4%] lg:mt-[12%] lg:mb-0 text-4xl lg:text-6xl text-white font-bold font-serif">
+              Ne voyagez plus.<br/>
+              Impréssionnez.
+            </h1>
+            <div className="lg:ml-[4%] mt-[3%]">
+              <ReserverButton2/>
+            </div>
+          </div>
+          
+        </div>
+      </section>
+      <section className="lg:min-h-screen p-8 lg:p-6 bg-primary">
         <h1 className="text-xl lg:text-4xl text-center font-serif font-bold text-secondary">
           Montrez à bord de l'exception
         </h1>
@@ -147,7 +194,7 @@ export default function Home() {
               <div className="w-6 aspect-square bg-secondary rounded-full"></div>
               <div className="w-6 aspect-square bg-secondary rounded-full"></div>
             </div>
-            <div className="lg:mt-[10%]">
+            <div className="lg:mt-[10%] mt-[5%]">
               <ReserverButton/>
             </div>
           </div>

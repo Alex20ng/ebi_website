@@ -9,7 +9,7 @@ export const ReserverButton = () => {
         <motion.button
             whileTap={{scale: 0.95}}
             whileHover={{scale: 1.05}}
-            className="w-[40%] lg:w-[80%] flex gap-3 p-1 text-xs justify-center items-center bg-secondary font-bold text-white rounded-3xl mt-[15%] cursor-pointer"
+            className="w-[30%] lg:w-[80%] flex gap-3 p-1 text-xs justify-center items-center bg-secondary font-bold text-white rounded-3xl cursor-pointer"
         >
             Reservez 
             <ArrowRightIcon/>
